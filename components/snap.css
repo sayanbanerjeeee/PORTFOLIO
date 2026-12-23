@@ -1,0 +1,19 @@
+.snap-stage {
+  position: fixed; inset: 0; z-index: 12; overflow: hidden;
+  visibility: hidden; pointer-events: none;
+}
+.snap-arm { overflow: hidden; will-change: transform;
+  position: absolute; width: max(73vw, min(116vw, 68vh)); aspect-ratio: 3;
+  top: 50%; margin-top: min(-12.1667vw, max(-19.3333vw, -11.3333vh));
+}
+.snap-arm div { width: 100%; height: 300%; will-change: transform; background: url(/marble-hands.png) center top / 100% 100% no-repeat; }
+.snap-left { right: 50%; transform-origin: right center; }
+.snap-left div { transform: scaleX(-1); }
+.snap-right { left: 50%; transform-origin: left center; }
+.snap-spark {
+  position: absolute; top: 50%; left: 50%; translate: -50% -50%; opacity: 0;
+}
+.snap-spark { width: 16vmin; aspect-ratio: 1; background: radial-gradient(closest-side,#fff 6%, #fff7be 14%,#ffbd4699 38%,transparent); }
+.snap-flash { position: absolute; inset: 0; opacity: .005; background: radial-gradient(ellipse closest-side,#fff 12%,#fff2ce 52%,#ffde9933 110%); }
+.snap-dust { position: absolute; inset: 0; width: 100%; height: 100%; }
+.snap-spark, .snap-flash, .snap-dust { will-change: opacity, transform; }
