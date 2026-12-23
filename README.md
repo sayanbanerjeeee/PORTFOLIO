@@ -10,7 +10,7 @@ I’m Sayan, a computer science undergraduate at KIIT University. I build softwa
 
 - **Home** — A finger snap reveals my avatar on a floating island. The sky cycles through day, sunset and night every 20 seconds. Pick a sky manually or turn on Sound for a lo-fi soundtrack generated in the browser.
 - **Experience** — Use the arrows to browse my work and contributions. Move the pointer around the workstation to change the camera angle. As you scroll, the avatar rolls the chair aside, jumps into the next section and stretches.
-- **Selected Work** — Scroll to rotate five curved project previews around the avatar. Select a preview to open the project in a new tab.
+- **Selected Work** — Scroll to rotate six curved project previews around the avatar. Select a preview to open the project in a new tab.
 - **Technical Skills** — Explore eight categories with an interactive mechanical keyboard. Select a category, scroll through the section or press the orange return key to advance.
 - **Contact** — Open the contact dialog from the menu or footer to call or email me. The résumé is also available under Things I Build.
 
@@ -18,6 +18,7 @@ I’m Sayan, a computer science undergraduate at KIIT University. I build softwa
 
 | Project | What it does |
 | --- | --- |
+| [Marketroom](https://marketroom.vercel.app/) · [Source](https://github.com/sayanbanerjeeee/Marketroom) | Compares 10,000 historical Indian stock openings and tracks trades, fees and forecast errors. |
 | [Huddle](https://huddle-gamma-mauve.vercel.app/) | Hosts small-group video meetings. |
 | [KampusRath](https://frontend-delta-one-jz8r1mj9u8.vercel.app/) | Helps KIIT students find and share rides. |
 | [Afterglow](https://afterglow-coral.vercel.app/) | Keeps a private journal and memory collection behind sign-in. |

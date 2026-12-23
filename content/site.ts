@@ -50,6 +50,7 @@ export const site = {
   work: {
     title: "Selected Work.",
     projects: [
+      { name: "Marketroom", tag: "Market simulations", art: "marketroom", url: "https://marketroom.vercel.app/" },
       { name: "Huddle", tag: "Group video calls", art: "meeting", url: "https://huddle-gamma-mauve.vercel.app/" },
       { name: "KampusRath", tag: "Campus mobility", art: "taxi", url: "https://frontend-delta-one-jz8r1mj9u8.vercel.app/" },
       { name: "Afterglow", tag: "Private journal", art: "sunset", url: "https://afterglow-coral.vercel.app/", note: "Sign-in required" },

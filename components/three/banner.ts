@@ -38,6 +38,21 @@ export function drawBanner(c: CanvasRenderingContext2D, project: Project, previe
     c.fillStyle = sheen;
     c.fillRect(0, 0, 800, 500);
   } else switch (project.art) {
+    case "marketroom": {
+      sky("#0b0c0e", "#211b13");
+      for (let i = 0; i < 17; i++) {
+        const x = 45 + i * 43;
+        const y = 330 - i * 13 + Math.sin(i * 1.31) * 42;
+        const height = 42 + (i % 5) * 13;
+        c.fillStyle = i % 4 === 2 ? "#ff6476" : "#38d7a7";
+        c.fillRect(x + 10, y - 23, 3, height + 46);
+        c.fillRect(x, y, 23, height);
+      }
+      c.fillStyle = "#ffc15b";
+      c.font = "bold 48px Arial, sans-serif";
+      c.fillText("Opening Lab", 38, 85);
+      break;
+    }
     case "meeting": {
       sky("#392594", "#7461ee", "#1a1348");
       // Four video tiles, with the camera control centered over the grid.
