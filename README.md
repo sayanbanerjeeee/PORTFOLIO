@@ -74,7 +74,3 @@ Open [localhost on port 3000](http://localhost:3000/). The portfolio runs withou
 To change a project, edit its entry in `content/site.ts` and place the matching WebP preview in `public/projects/` using the entry’s `art` value as its filename. To update the résumé, replace `public/resume.pdf` while keeping the filename unchanged.
 
 Run lint and a production build before publishing. Check the intro, chair-to-landing transition, project links, skills keyboard and contact dialog at desktop and phone widths. The live site is hosted on Vercel using the Next.js preset and the repository root as the application directory.
-
-## Credits
-
-The visual concept draws inspiration from [CodeofSagar](https://codeofsagar.in/). Sky panoramas and material textures come from [Poly Haven](https://polyhaven.com/). Technology logos come from Devicon and SVG Logos via Iconify. See the [texture credits](public/textures/CREDITS.md) and [logo licenses](public/skills/CREDITS.txt) for details.
